@@ -3,7 +3,7 @@ name: Deploy React App to GitHub Pages
 
 on:
   push:
-    branches: [ master ] # Change to 'master' if your default branch is master
+    branches: [ main ] # Change to 'master' if your default branch is master
 
 
 jobs:
